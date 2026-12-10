@@ -1,0 +1,2 @@
+214b849f535c7a78cff495386c6514f14cc42ae0d58ebf9d3a3263c653d1d267  initramfs-virt
+def1dce34ccfadd6052f9849549ba9f58d5e5a564f7e6169ecb4b8c6a07fab53  vmlinuz-virt
